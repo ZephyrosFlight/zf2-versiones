@@ -1,0 +1,5 @@
+version=1.21
+commit=0d50b6a
+fecha=2026-12-04T07:53Z
+paquete=zf2-arm64-0d50b6a.tar.gz
+sha256=95c1e17149a3fc4cb896a7ffa0ff83eb8000b13460741396a5dd84018ffb6446
