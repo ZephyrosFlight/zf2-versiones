@@ -1,0 +1,5 @@
+version=1.23
+commit=700fa50
+fecha=2026-12-10T22:28Z
+paquete=zf2-arm64-700fa50.tar.gz
+sha256=06cd34848c77de0a54cf07c4ccf5b2348a085f8f4dba79b5f58bed3636195b9e
