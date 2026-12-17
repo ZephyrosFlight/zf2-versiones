@@ -1,0 +1,5 @@
+version=1.23
+commit=f45f856
+fecha=2026-12-17T13:46Z
+paquete=zf2-arm64-f45f856.tar.gz
+sha256=2529e4b340e35e5efda045e088dc88a01f78b330e6f55f347b8740cc54ac31df
